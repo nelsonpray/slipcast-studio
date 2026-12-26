@@ -1,0 +1,360 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+
+  /* Atelier Daylight (Light) design tokens */
+  --studio-canvas: #F6F1E9;
+  --studio-inspector: #EFE9DE;
+  --studio-surface: #FAF7F2;
+  --studio-surface-recessed: #E7E0D3;
+  --studio-surface-hover: #E5DDD0;
+  --studio-elevated: #FFFDF9;
+  --studio-dock-bg: rgba(250, 247, 242, 0.90);
+  --studio-hud-bg: rgba(250, 247, 242, 0.84);
+  --studio-border: rgba(34, 30, 27, 0.12);
+  --studio-border-strong: rgba(34, 30, 27, 0.20);
+  --studio-divider-subtle: rgba(34, 30, 27, 0.08);
+  --studio-text: #221E1B;
+  --studio-text-secondary: #433C36;
+  --studio-muted: #6E655D;
+  --studio-dim: #8E847A;
+  --studio-accent: #C2593A;
+  --studio-accent-hover: #AE4B2E;
+  --studio-accent-contrast: #FAF7F2;
+  --studio-accent-soft: rgba(194, 89, 58, 0.13);
+  --studio-accent-ring: rgba(194, 89, 58, 0.45);
+  --studio-sage: #4F7366;
+  --studio-sage-soft: rgba(79, 115, 102, 0.13);
+  --studio-sage-text: #345448;
+  --studio-amber: #A66E28;
+  --studio-amber-soft: rgba(166, 110, 40, 0.13);
+  --studio-amber-text: #784D16;
+  --studio-danger: #B8423B;
+  --studio-danger-soft: rgba(184, 66, 59, 0.12);
+  --studio-danger-text: #8D2B25;
+  --studio-water: #3B6B8A;
+  --studio-plaster: #F5F0E6;
+  --studio-track: rgba(34, 30, 27, 0.18);
+  --studio-thumb-border: #FAF7F2;
+  --studio-shadow-soft: 0 1px 2px rgba(34, 30, 27, 0.08);
+  --studio-shadow-float: 0 12px 30px rgba(34, 30, 27, 0.14);
+  --studio-backdrop-scrim: rgba(34, 30, 27, 0.36);
+  --studio-scrollbar: rgba(34, 30, 27, 0.18);
+  --studio-scrollbar-hover: rgba(34, 30, 27, 0.32);
+  --studio-grain-opacity: 0.032;
+
+  /* 2D drafting blueprint */
+  --blueprint-bg: #FBF8F1;
+  --blueprint-grid-minor: rgba(34, 30, 27, 0.045);
+  --blueprint-grid-major: rgba(34, 30, 27, 0.10);
+  --blueprint-axis: rgba(34, 30, 27, 0.34);
+  --blueprint-tick: #786E65;
+  --blueprint-ghost-fill: rgba(110, 101, 93, 0.08);
+  --blueprint-ghost-stroke: rgba(110, 101, 93, 0.36);
+  --blueprint-wet-fill: rgba(59, 107, 138, 0.08);
+  --blueprint-wet-stroke: #3B6B8A;
+  --blueprint-spare-fill: rgba(166, 110, 40, 0.12);
+  --blueprint-spare-stroke: #A66E28;
+  --blueprint-node-fill: #FAF7F2;
+  --blueprint-node-stroke: #221E1B;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* Kiln Dusk (Dark) design tokens */
+  --studio-canvas: #161412;
+  --studio-inspector: #1F1C19;
+  --studio-surface: #282420;
+  --studio-surface-recessed: #141210;
+  --studio-surface-hover: #332E29;
+  --studio-elevated: #25211D;
+  --studio-dock-bg: rgba(31, 28, 25, 0.90);
+  --studio-hud-bg: rgba(31, 28, 25, 0.84);
+  --studio-border: rgba(242, 236, 227, 0.10);
+  --studio-border-strong: rgba(242, 236, 227, 0.18);
+  --studio-divider-subtle: rgba(242, 236, 227, 0.07);
+  --studio-text: #F2ECE3;
+  --studio-text-secondary: #D4CBC0;
+  --studio-muted: #A39A8F;
+  --studio-dim: #797168;
+  --studio-accent: #D9704F;
+  --studio-accent-hover: #E48263;
+  --studio-accent-contrast: #161412;
+  --studio-accent-soft: rgba(217, 112, 79, 0.17);
+  --studio-accent-ring: rgba(217, 112, 79, 0.50);
+  --studio-sage: #6E9C8B;
+  --studio-sage-soft: rgba(110, 156, 139, 0.16);
+  --studio-sage-text: #9BC4B4;
+  --studio-amber: #D49A5A;
+  --studio-amber-soft: rgba(212, 154, 90, 0.16);
+  --studio-amber-text: #E9C18E;
+  --studio-danger: #E06C65;
+  --studio-danger-soft: rgba(224, 108, 101, 0.16);
+  --studio-danger-text: #F6CAC6;
+  --studio-water: #8EB6D1;
+  --studio-plaster: #EFECE6;
+  --studio-track: rgba(242, 236, 227, 0.18);
+  --studio-thumb-border: #1F1C19;
+  --studio-shadow-soft: 0 1px 2px rgba(0, 0, 0, 0.45);
+  --studio-shadow-float: 0 14px 36px rgba(0, 0, 0, 0.52);
+  --studio-backdrop-scrim: rgba(10, 9, 8, 0.65);
+  --studio-scrollbar: rgba(242, 236, 227, 0.14);
+  --studio-scrollbar-hover: rgba(242, 236, 227, 0.26);
+  --studio-grain-opacity: 0.028;
+
+  /* 2D drafting blueprint */
+  --blueprint-bg: #181613;
+  --blueprint-grid-minor: rgba(242, 236, 227, 0.032);
+  --blueprint-grid-major: rgba(242, 236, 227, 0.075);
+  --blueprint-axis: rgba(242, 236, 227, 0.34);
+  --blueprint-tick: #8B8277;
+  --blueprint-ghost-fill: rgba(242, 236, 227, 0.055);
+  --blueprint-ghost-stroke: rgba(242, 236, 227, 0.28);
+  --blueprint-wet-fill: rgba(142, 182, 209, 0.09);
+  --blueprint-wet-stroke: #8EB6D1;
+  --blueprint-spare-fill: rgba(212, 154, 90, 0.13);
+  --blueprint-spare-stroke: #D49A5A;
+  --blueprint-node-fill: #F2ECE3;
+  --blueprint-node-stroke: #181613;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    height: 100dvh;
+    margin: 0;
+    background-color: var(--studio-canvas);
+    color: var(--studio-text);
+    font-family:
+      "Plus Jakarta Sans",
+      ui-sans-serif,
+      system-ui,
+      -apple-system,
+      BlinkMacSystemFont,
+      "Segoe UI",
+      sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  code,
+  kbd,
+  pre,
+  .font-mono {
+    font-family:
+      "IBM Plex Mono",
+      ui-monospace,
+      "SF Mono",
+      "Cascadia Mono",
+      Menlo,
+      Monaco,
+      Consolas,
+      monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.font-serif-studio {
+  font-family: "Fraunces", Georgia, "Times New Roman", serif;
+  font-variation-settings: "SOFT" 45, "WONK" 0;
+}
+
+/* Theme-synced 3D gallery cyclorama backdrop */
+.studio-viewport-bg {
+  background: radial-gradient(
+    circle at 50% 42%,
+    #E6DDD0 0%,
+    #DDD2C3 56%,
+    #D1C4B2 100%
+  );
+}
+
+[data-theme="dark"] .studio-viewport-bg {
+  background: radial-gradient(
+    circle at 50% 42%,
+    #221F1C 0%,
+    #191714 58%,
+    #13110F 100%
+  );
+}
+
+/* Lightweight static 128×128 cached paper/clay grain tile (zero live SVG filter cost) */
+@layer components {
+  .studio-grain-surface {
+    position: relative;
+  }
+
+  .studio-grain-surface::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image: var(--studio-grain-url, none);
+    background-repeat: repeat;
+    background-size: 128px 128px;
+    opacity: var(--studio-grain-opacity);
+    z-index: 0;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Tactile hairline range slider (track fill is rendered by PrecisionSlider / DockExplodeSlider) */
+input[type="range"].studio-range {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+  margin: 0;
+  height: 16px;
+}
+
+input[type="range"].studio-range:focus {
+  outline: none;
+}
+
+input[type="range"].studio-range::-webkit-slider-runnable-track {
+  height: 2px;
+  border-radius: 9999px;
+  background: transparent;
+}
+
+input[type="range"].studio-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 12px;
+  width: 12px;
+  margin-top: -5px;
+  border-radius: 9999px;
+  background: var(--studio-text);
+  border: 1.5px solid var(--studio-thumb-border);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35), 0 0 0 1px var(--studio-border);
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.12s ease;
+}
+
+input[type="range"].studio-range:hover::-webkit-slider-thumb {
+  transform: scale(1.1);
+  box-shadow: 0 0 0 3px var(--studio-accent-soft), 0 1px 4px rgba(0, 0, 0, 0.35);
+}
+
+input[type="range"].studio-range:focus-visible::-webkit-slider-thumb {
+  box-shadow: 0 0 0 3px var(--studio-accent-ring), 0 1px 4px rgba(0, 0, 0, 0.35);
+}
+
+input[type="range"].studio-range::-moz-range-track {
+  height: 2px;
+  border-radius: 9999px;
+  background: transparent;
+}
+
+input[type="range"].studio-range::-moz-range-thumb {
+  height: 12px;
+  width: 12px;
+  border-radius: 9999px;
+  background: var(--studio-text);
+  border: 1.5px solid var(--studio-thumb-border);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35), 0 0 0 1px var(--studio-border);
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+/* Remove raw number spinner arrows inside compact numeric inputs */
+input[type="number"].studio-num::-webkit-outer-spin-button,
+input[type="number"].studio-num::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type="number"].studio-num {
+  -moz-appearance: textfield;
+}
+
+/* Custom sleek studio scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--studio-scrollbar);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--studio-scrollbar-hover);
+}
+
+/* Crisp black-on-white Printable Pour Sheet styles */
+@media print {
+  @page {
+    size: auto;
+    margin: 14mm;
+  }
+
+  html,
+  body,
+  #root {
+    background: #ffffff !important;
+    color: #141414 !important;
+    overflow: visible !important;
+    height: auto !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .studio-grain-surface::before {
+    display: none !important;
+  }
+
+  .print-only-sheet {
+    display: block !important;
+    position: static !important;
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #ffffff !important;
+    color: #141414 !important;
+    box-shadow: none !important;
+    border: none !important;
+  }
+
+  .print-only-sheet * {
+    color: #141414 !important;
+    background: transparent !important;
+    border-color: #d4d2cc !important;
+    box-shadow: none !important;
+  }
+
+  .print-only-sheet table {
+    border-collapse: collapse;
+    width: 100%;
+  }
+
+  .print-only-sheet th,
+  .print-only-sheet td {
+    border-bottom: 1px solid #d4d2cc !important;
+    padding: 6px 8px !important;
+  }
+
+  .print-only-sheet thead th {
+    border-top: 1.5px solid #141414 !important;
+    border-bottom: 1.5px solid #141414 !important;
+  }
+
+  .print-only-sheet tfoot td {
+    border-top: 1.5px solid #141414 !important;
+    border-bottom: 1.5px solid #141414 !important;
+  }
+}

@@ -1,0 +1,75 @@
+# ------------------------------------------------------------------------------
+# Dependencies & package manager caches
+# (Primary lockfiles package-lock.json and sidecar/uv.lock stay tracked)
+# ------------------------------------------------------------------------------
+node_modules/
+.npm/
+.pnpm-store/
+
+# Python virtualenvs & caches (sidecar/)
+.venv/
+sidecar/.venv/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+sidecar/.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# ------------------------------------------------------------------------------
+# Build & bundler outputs
+# ------------------------------------------------------------------------------
+dist/
+build/
+.vite/
+*.tsbuildinfo
+coverage/
+*.tgz
+
+# ------------------------------------------------------------------------------
+# Environment & local secrets
+# ------------------------------------------------------------------------------
+.env
+.env.local
+.env.*.local
+*.local
+*.pem
+*.key
+*.secret
+
+# ------------------------------------------------------------------------------
+# Editor, OS & local agent scratch files
+# ------------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.swp
+*.swo
+*~
+*.log
+npm-debug.log*
+.claude/
+.cursor/
+.antigravity/
+tmp/
+scratch/
+
+# ------------------------------------------------------------------------------
+# Runtime Studio Shelf saves, local test fixtures & generated 3D exports
+# ------------------------------------------------------------------------------
+saved_projects/
+test_models/
+*.stl
+*.3mf
+*.obj
+*.gcode
+*.bgcode
+
+# Keep intentional sample assets tracked if added under examples/ or assets/
+!examples/**
+!assets/**
+SPEC.md

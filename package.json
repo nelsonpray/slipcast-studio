@@ -1,0 +1,55 @@
+{
+  "name": "slipcast-studio",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Local-first browser CAD studio for designing ceramic vessels, watertight plaster moulds, and 3D-printable FDM casting cases.",
+  "author": "Nelson Pray",
+  "license": "AGPL-3.0-only",
+  "keywords": [
+    "slipcasting",
+    "ceramics",
+    "3d-printing",
+    "mould-making",
+    "threejs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nelsonpray/slipcast-studio"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:real": "RUN_REAL_MODEL_TESTS=1 vitest run src/geometry/__tests__/realModel.test.ts",
+    "typecheck": "tsc --noEmit",
+    "sidecar": "uv --directory sidecar run uvicorn app:app --host 127.0.0.1 --port 8765",
+    "studio:lan": "node scripts/studio-lan.mjs"
+  },
+  "dependencies": {
+    "@fontsource/fraunces": "^5.3.2",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@fontsource/plus-jakarta-sans": "^5.3.1",
+    "@react-three/drei": "^10.0.0",
+    "@react-three/fiber": "^9.0.0",
+    "fflate": "^0.8.2",
+    "lucide-react": "^0.487.0",
+    "manifold-3d": "^3.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "three": "^0.174.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/three": "^0.174.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "qrcode-terminal": "^0.12.0",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.7.3",
+    "vite": "^6.2.0",
+    "vitest": "^3.0.8"
+  }
+}
