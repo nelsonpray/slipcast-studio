@@ -214,6 +214,4 @@ SlipCast Studio was designed and directed by **Nelson Pray** and built collabora
 
 ## License
 
-SlipCast Studio is licensed under the **GNU Affero General Public License v3.0** — see [LICENSE](LICENSE) for full terms.
-
-Copyright © 2026 Nelson Pray.
+Copyright (C) 2026 Nelson Pray. Licensed under the [GNU Affero General Public License v3.0](LICENSE).
