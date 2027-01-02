@@ -1,0 +1,7 @@
+.git
+node_modules
+dist
+sidecar/.venv
+sidecar/__pycache__
+docs
+*.md

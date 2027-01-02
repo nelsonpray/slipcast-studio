@@ -1,0 +1,9 @@
+services:
+  slipcast-studio:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: slipcast-studio
+    restart: unless-stopped
+    ports:
+      - "5173:80"
